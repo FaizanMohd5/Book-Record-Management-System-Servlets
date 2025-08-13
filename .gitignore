@@ -1,0 +1,54 @@
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# Build output
+/bin/
+/build/
+/target/
+/out/
+
+# Maven or Gradle
+.mvn/
+.gradle/
+**/dependency-reduced-pom.xml
+**/build.log
+
+# Web server config
+/.tomcatplugin
+/.idea/
+*.iml
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Java-specific
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE-specific
+*.launch
+*.classpath
+*.project
+*.settings/
+
+# Resource folders (optional if generated)
+src/main/resources/bootstrap/
+src/main/resources/static/
+src/main/resources/templates/
+
+# Ignore compiled JSPs
+*.jsp.class
+
+# Ignore database config if sensitive
+src/main/resources/db.properties
